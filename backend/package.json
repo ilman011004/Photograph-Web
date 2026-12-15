@@ -1,0 +1,19 @@
+{
+  "name": "malens-creative-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "db:setup": "node src/config/setupDb.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^10.6.7",
+    "noirframe-visual-studio": "file:..",
+    "pg": "^8.13.3"
+  }
+}
