@@ -10,33 +10,33 @@ e:\PHOTOGRAPH\
 │   │   ├── schema.sql           # Tabel users, services, packages, portfolio_items, addons, bookings, dll
 │   │   └── seed.sql
 │   ├── src/
-│   │   ├── config/              # Koneksi PostgreSQL pool & setupDb
-│   │   ├── data/                # Seed data 6 kategori, 18 paket, 18 portofolio
-│   │   ├── middleware/auth.js   # Proteksi JWT (requireAuth & requireAdmin)
+│   │   ├── config/            
+│   │   ├── data/                
+│   │   ├── middleware/auth.js  
 │   │   ├── routes/
-│   │   │   ├── auth.js          # POST /api/auth/register, /login, GET /me
-│   │   │   ├── catalog.js       # Katalog & portofolio per kategori
-│   │   │   ├── bookings.js      # Pemesanan pelanggan (wajib login)
-│   │   │   └── admin.js         # Manajemen pesanan, portofolio & harga (khusus admin)
-│   │   ├── utils/auth.js        # Scrypt password hashing & HMAC JWT
+│   │   │   ├── auth.js          
+│   │   │   ├── catalog.js     
+│   │   │   ├── bookings.js    
+│   │   │   └── admin.js        
+│   │   ├── utils/auth.js       
 │   │   └── index.js
 │   ├── .env
 │   └── package.json
-├── frontend/                    # React + Vite + React Router
-│   ├── public/images/           # Aset visual foto & banner 6 kategori
+├── frontend/                   
+│   ├── public/images/          
 │   └── src/
-│       ├── components/          # Navbar, Footer, LightboxModal, ReceiptModal, WhatsAppWidget
-│       ├── context/             # AuthContext & CatalogContext
+│       ├── components/          
+│       ├── context/            
 │       ├── pages/
 │       │   ├── HomePage.jsx
 │       │   ├── AboutPage.jsx
 │       │   ├── PricelistPage.jsx
-│       │   ├── PortfolioListPage.jsx      # 6 strip horizontal full-width (/portofolio & /photographer)
-│       │   ├── CategoryPortfolioPage.jsx  # Halaman portofolio per kategori (/portofolio/:category)
+│       │   ├── PortfolioListPage.jsx      
+│       │   ├── CategoryPortfolioPage.jsx  
 │       │   ├── ServicePage.jsx
-│       │   ├── LoginPage.jsx              # Login & Daftar Pelanggan (/login)
-│       │   ├── BookingPage.jsx            # Pesan Photographer — Wajib Login (/booking)
-│       │   └── AdminPage.jsx              # Login & Dashboard Admin khusus via /admin
+│       │   ├── LoginPage.jsx            
+│       │   ├── BookingPage.jsx          
+│       │   └── AdminPage.jsx             
 │       ├── services/api.js
 │       ├── styles/main.css
 │       └── App.jsx
